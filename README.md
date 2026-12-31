@@ -2,6 +2,8 @@
 
 建築確認申請の図面と申請書類を作る「作成の補助」の人と、その建築会社の建築士が使うシステムです。指定確認検査機関などへ出す書類づくりを、点検と記録で支えます。
 
+- デモ: https://proto.exbridge.jp/kkakunin/
+- 導入版（Kurage App Store）: https://kappstore.exbridge.jp/app.php?id=4a60f8d5d061b3a5
 - 入れ方: [docs/01_setup.md](docs/01_setup.md)
 - Claude Code などの AI から使う（MCP）: [docs/02_mcp.md](docs/02_mcp.md)
 - 根拠の条文と、様式の欄の取り出し方: [docs/03_law.md](docs/03_law.md)
