@@ -1,0 +1,8 @@
+outputs/
+*.sqlite
+kkakunin_data/
+public/kkakunin_config.php
+__pycache__/
+.env
+# e-Gov から取り直せる大きな本文（scripts/extract_law.py --fetch）。様式の PDF と fetched.json は残す
+data/law/*.xml
